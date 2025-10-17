@@ -1,0 +1,28 @@
+# LangChain and AI
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+
+# External API Tools
+wikipedia
+arxiv
+google-search-results
+
+# Vector Store
+faiss-cpu
+
+# Web Framework and Server
+fastapi
+uvicorn[standard]
+pydantic
+
+# Environment and Utils
+python-dotenv
+
+# HTTP Client for health checks
+requests
+
+# Development
+ipykernel
